@@ -1,0 +1,31 @@
+/* Container for the entire clock, centers content vertically and horizontally */
+.clock-container {
+  display: flex;
+  flex-direction: column;         /* stack children vertically */
+  justify-content: center;        /* center vertically */
+  align-items: center;            /* center horizontally */
+  height: 100vh;                  /* full viewport height */
+  width: 100vw;                   /* full viewport width */
+  background-color: #884499;      /* purple background color */
+  color: #ffffff;                 /* white text for contrast */
+  font-family: 'Times New Roman', Times, serif; /* font style */
+  text-align: center;             /* center text */
+  margin: 0;                      /* remove default margin */
+}
+
+/* Title of the clock (optional if using a header) */
+.clock-title {
+  font-size: 2.5rem;                          /* large font for title */
+  margin-bottom: 1rem;                        /* spacing below title */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* subtle shadow for depth */
+}
+
+/* Styling for the clock display (date & time) */
+.clock-time {
+  font-size: 1.8rem;                          /* font size for the time */
+  font-weight: bold;                           /* make numbers bold */
+  background: rgba(255, 255, 255, 0.15);      /* semi-transparent background */
+  padding: 1rem 2rem;                          /* space around the text */
+  border-radius: 12px;                         /* rounded corners */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);  /* shadow for depth */
+}
